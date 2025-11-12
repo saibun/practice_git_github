@@ -2,4 +2,6 @@ fixed all bugs
 one more bug fixed
 two bug fixed
 third bug solved
-footer section 2024
+
+footer 2025
+
