@@ -3,3 +3,5 @@ start working on file1 at time 4.46pm
 3rd work at 6.58pm
 OWNER - SAIKAT CHATTERJEE
 demo part for will-delete
+-----------------------------------
+Day 2 git diff practice
