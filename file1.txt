@@ -5,3 +5,5 @@ OWNER - SAIKAT CHATTERJEE
 demo part for will-delete
 -----------------------------------
 Day 2 git diff practice
+-----------------------------------
+check stash in file1
