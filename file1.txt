@@ -9,3 +9,5 @@ Day 2 git diff practice
 check stash in file1
 -----------------------------------
 pinkmode file added
+-----------------------------------
+purple file added
